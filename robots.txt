@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dokuch1977.github.io/ebonions/sitemap.xml
